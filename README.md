@@ -26,7 +26,7 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
 
  # Inicializando o CubeMx:
  - **1º Passo:** Abra o CubeMX e crie um novo projeto seguindo o caminho FiLE -> New Project.
-
+![Image](https://github.com/user-attachments/assets/ae35605e-aea5-42db-85f7-426acd87450e)
 
 
 
