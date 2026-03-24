@@ -26,9 +26,9 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
  # Inicializando o CubeIDE:
  - **1º Passo:** Abra o CubeIDE e crie um novo projeto seguindo o caminho **File -> New Project -> STM32 Project**.
    
-![Image](https://github.com/user-attachments/assets/ae35605e-aea5-42db-85f7-426acd87450e)
+![Image](https://github.com/user-attachments/assets/889c2ded-44c1-4410-9d53-c8541283c836)
 
-- **2º Passo:** Com a aba **MCU/MPU SELECTOR** selecionada vá em **Comercial Part Number** e procure pelo o microncontrolador STM32L010F4P6 e selecione o chip e clique em **Start Project**.
+- **2º Passo:** Com a aba **MCU/MPU SELECTOR** selecionada vá em **Comercial Part Number** e procure pelo o microncontrolador STM32L010F4P6 e selecione o chip e clique em **Next**.
 
 ![Image](https://github.com/user-attachments/assets/87be7aa0-8fc3-4537-84ff-9510c6218c86)
 
@@ -39,6 +39,8 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
 - **4º Passo:** Agora selecione a porta PA4 e clique em GPIO_Output.
 
 ![Image](https://github.com/user-attachments/assets/d7a6cd4f-b85a-4163-a759-4e4cfa1e4fa6)
+
+- **5 Passo:** 
 
 
 
