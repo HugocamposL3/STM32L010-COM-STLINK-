@@ -31,6 +31,7 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
 
 - **2º Passo:** Com a aba **MCU/MPU SELECTOR** selecionada vá em **Comercial Part Number** e prcoure pelo o microncontrolador STM32L010F4P6 e selecione o chip e clique em **Start Project**.
 
+https://github.com/Insper-Mecat-LSM/STM32L010-COM-STLINK-/issues/2#issue-4130254373
   
 
 
