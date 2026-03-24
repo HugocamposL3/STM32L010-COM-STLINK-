@@ -29,9 +29,15 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
    
 ![Image](https://github.com/user-attachments/assets/ae35605e-aea5-42db-85f7-426acd87450e)
 
-- **2º Passo:** Com a aba **MCU/MPU SELECTOR** selecionada vá em **Comercial Part Number** e prcoure pelo o microncontrolador STM32L010F4P6 e selecione o chip e clique em **Start Project**.
+- **2º Passo:** Com a aba **MCU/MPU SELECTOR** selecionada vá em **Comercial Part Number** e procure pelo o microncontrolador STM32L010F4P6 e selecione o chip e clique em **Start Project**.
 
-![Image](https://github.com/user-attachments/assets/d40b61a6-23a3-4ab0-993a-cbe02efb044c)
+![Image](https://github.com/user-attachments/assets/87be7aa0-8fc3-4537-84ff-9510c6218c86)
+
+- **3º Passo:** Com a parte de **Pinout & Configuration** aberta, clique na porta PA14 do chip e selecione **SYS_SWCLK**, duas portas do chip irão ficar verde.
+
+![Image](https://github.com/user-attachments/assets/098899dd-7d59-432c-a1aa-2b13d3838223)
+
+- **4º Passo:** Agora selecione a porta PA4 e clique em GPIO_Output.
   
 
 
