@@ -38,7 +38,8 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
 ![Image](https://github.com/user-attachments/assets/098899dd-7d59-432c-a1aa-2b13d3838223)
 
 - **4º Passo:** Agora selecione a porta PA4 e clique em GPIO_Output.
-  
+
+![Image](https://github.com/user-attachments/assets/d7a6cd4f-b85a-4163-a759-4e4cfa1e4fa6)
 
 
 
