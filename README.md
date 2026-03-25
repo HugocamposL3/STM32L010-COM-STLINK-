@@ -22,6 +22,7 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
 * ST-LINK
 * Led Amarelo
 * Resistor de 220R
+* Adaptador de SMD - SOP-4/SSOP-4 para DIP20
 
  # Inicializando o CubeIDE:
  - **1º Passo:** Abra o CubeIDE e crie um novo projeto seguindo o caminho **File -> New Project -> STM32 Project**.
@@ -54,6 +55,19 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
 HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_4);	
 HAL_Delay(500);
 ```
+- De acordo com a imagem abaixo:
+  
+  <img width="437" height="107" alt="Image" src="https://github.com/user-attachments/assets/9625b087-16dc-4e80-92de-19bed24c327b" />
+
+- Pronto nosso código foi feito, agora do lado do martelo que tem na parte de cima da página, terá um icone com uma folha escrito **010** se você passar o mouser por cima, vai aparecer **build all** clique nesse icone e espere até o CubeIDE para de carregar, essa parte o programa irá verificar se o seu código não tem nenhum warning ou erro.
+
+![Image](https://github.com/user-attachments/assets/91198d00-710b-4811-9456-7a43f13ebb69)
+
+- Finalizando essa parte, agora iremos para a montagem do hardware, mas não feche o CubeIDE porque iremos voltar aqui daqui a pouco.
+
+  # Montando o Circuito:
+  
+- Nessa etapa nós iremos precisar daqueles materiais que estão escrito no inicio da nossa documentação e realizar a solda do chip STM32l010F4P6 no adaptador de SMD e utilizar ele na protoboard.
 
 
 
