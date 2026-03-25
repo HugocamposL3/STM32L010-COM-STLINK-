@@ -67,7 +67,15 @@ HAL_Delay(500);
 
   # Montando o Circuito:
   
-- Nessa etapa nós iremos precisar daqueles materiais que estão escrito no inicio da nossa documentação e realizar a soldagem do chip STM32l010F4P6 no adaptador de SMD e utilizar ele na protoboard.
+- Nessa etapa nós iremos precisar daqueles materiais que estão escrito no inicio da nossa documentação e realizar a soldagem do chip STM32L010F4P6 no adaptador de SMD e utilizar ele na protoboard.
+
+- Deverá ficar conforme a imagem abaixo, a unica diferença é que o adaptador SMD utilizado nesse tutorial é para o chip de 28 pinos, porém ele também vai fucncionar. 
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/04d34963-d474-4ce2-80fa-726a11064f32" width="300px" />
+</div>
+
+- Agora seguindo o esquemático abaixo, monte o seu circuito:
 
 
 
