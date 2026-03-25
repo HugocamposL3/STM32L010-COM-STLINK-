@@ -75,8 +75,11 @@ HAL_Delay(500);
 <img src="https://github.com/user-attachments/assets/04d34963-d474-4ce2-80fa-726a11064f32" width="300px" />
 </div>
 
-- Agora seguindo o esquemático abaixo, monte o seu circuito:
 
+- Agora seguindo o esquemático abaixo, monte o seu circuito:
+  
+
+<img width="3000" height="2738" alt="Image" src="https://github.com/user-attachments/assets/fbbf8795-01bb-4a51-afbc-13a293a8109a" />
 
 
 
