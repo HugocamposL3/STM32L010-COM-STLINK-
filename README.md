@@ -67,7 +67,7 @@ HAL_Delay(500);
 
   # Montando o Circuito:
   
-- Nessa etapa nós iremos precisar daqueles materiais que estão escrito no inicio da nossa documentação e realizar a solda do chip STM32l010F4P6 no adaptador de SMD e utilizar ele na protoboard.
+- Nessa etapa nós iremos precisar daqueles materiais que estão escrito no inicio da nossa documentação e realizar a soldagem do chip STM32l010F4P6 no adaptador de SMD e utilizar ele na protoboard.
 
 
 
