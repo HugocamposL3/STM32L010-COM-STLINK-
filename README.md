@@ -44,6 +44,16 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
 
 - **6 Passo:** Com essa parte da configuração feita, vá até o disquete e clique nele, o projeto irá salvar as mudanças e automaticamente voltará para a parte de edição de código, já com as inicializações realizadas. 
 
+![Image](https://github.com/user-attachments/assets/9908c361-a1dc-43c7-8688-9aafade4ccbb)
+
+ # Inicializando o Código e Compilando:
+
+ - Esse código será bem simples e só iremos adicionar duas linhas comando, na linha 95 do **main.c** estará escrito **while (1)** e embaixo na linha 96 uma chave estará aberta, estre essa chave onde está escrito **/* USER CODE END WHILE*/** escreva o texto abaixo:
+
+```javascript
+HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_4);	
+HAL_Delay(500);
+```
 
 
 
