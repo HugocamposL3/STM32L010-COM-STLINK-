@@ -99,6 +99,8 @@ HAL_Delay(500);
    
  - O código vai ser carregado no chip automaticamente e se a montagem estiver correta o led deverá piscar de acordo com o GIF abaixo.
 
+![Image](https://github.com/user-attachments/assets/a0bcb0ed-b183-4ac3-9515-d9dce996bab1)
+
 
 
 
