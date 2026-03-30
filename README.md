@@ -94,6 +94,8 @@ HAL_Delay(500);
    ![Image](https://github.com/user-attachments/assets/f0cad309-7cee-4bb2-88fd-dc60960bf5ff)
    
  - **3º Passo:** Na tela **Edit Configuration** clique na aba **Debugger**, selecione **ST-LINK S/N** e aperte o botão de **Scan**, um número vai ser reconhecido, selecione esse número e após isso clique em **Apply** e depois **Ok**.
+
+   ![Image](https://github.com/user-attachments/assets/668ddfd2-9acd-40d3-9510-d1acadba852d)
    
  - O código vai ser carregado no chip automaticamente e se a montagem estiver correta o led deverá piscar de acordo com o GIF abaixo.
 
