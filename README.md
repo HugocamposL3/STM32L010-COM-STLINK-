@@ -79,9 +79,23 @@ HAL_Delay(500);
 - Agora seguindo o esquemático abaixo, monte o seu circuito:
   
 
-<img width="3000" height="2738" alt="Image" src="https://github.com/user-attachments/assets/fbbf8795-01bb-4a51-afbc-13a293a8109a" />
+<img width="3000" height="2738" alt="Image" src="https://github.com/user-attachments/assets/63d9bc08-7b84-4534-a01f-b09ad9fb9caa" />
 
 <img width="953" height="811" alt="Image" src="https://github.com/user-attachments/assets/209c625d-3eea-44b3-a393-ba9e28b97936" />
+
+# Testando o Código e Montagem 
+
+- Vamos agora compilar o código na nosso chip STM32L010F4P6, voltaremos para o software stm32 Cube IDE e seguiremos os passos abaixo:
+
+ - **1º Passo:** Plugue o cabo USB conectado ao computador já com a montagem (ST-LINK + Chip) conectados.
+   
+ - **2º Passo:** No STM32 CubeIDE haverá um icone de **Play Verde (Run)** clique na seta ao lado dele e vá até **Run As** e depois **STM32 C/C++ Application**.
+   
+ - **3º Passo:** Na tela **Edit Configuration** clique na aba **Debugger**, selecione **ST-LINK S/N** e aperte o botão de **Scan**, um número vai ser reconhecido, selecione esse número e após isso clique em **Apply** e depois **Ok**.
+   
+ - O código vai ser carregado no chip automaticamente e se a montagem estiver correta o led deverá piscar de acordo com o GIF abaixo.
+
+
 
 
 
