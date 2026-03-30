@@ -90,6 +90,8 @@ HAL_Delay(500);
  - **1º Passo:** Plugue o cabo USB conectado ao computador já com a montagem (ST-LINK + Chip) conectados.
    
  - **2º Passo:** No STM32 CubeIDE haverá um icone de **Play Verde (Run)** clique na seta ao lado dele e vá até **Run As** e depois **STM32 C/C++ Application**.
+
+   ![Image](https://github.com/user-attachments/assets/f0cad309-7cee-4bb2-88fd-dc60960bf5ff)
    
  - **3º Passo:** Na tela **Edit Configuration** clique na aba **Debugger**, selecione **ST-LINK S/N** e aperte o botão de **Scan**, um número vai ser reconhecido, selecione esse número e após isso clique em **Apply** e depois **Ok**.
    
