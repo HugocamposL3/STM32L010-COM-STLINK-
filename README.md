@@ -12,7 +12,7 @@ Como carregar um código em um chip STM32L010F4P6, utilizando o ST-LINK de forma
 
 ## Introdução:
 
-Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a inicialização sera realizada pelo o software CubeMX e a programação esccrita no Software CubeIDE.
+Nesse tutorial iremos carregar um código em que objetivo será de piscar um led, toda a inicialização e programação vai ser realizada pelo o software Software CubeIDE.
 
 ## Materiais Utilizados:
 
@@ -20,12 +20,12 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
 * Jumpers
 * Micrcontrolador STM32L010F4P6
 * ST-LINK
-* Led Amarelo
+* Led Branco
 * Resistor de 220R
 * Adaptador de SMD - SOP-4/SSOP-4 para DIP20
 
  # Inicializando o CubeIDE:
- - **1º Passo:** Abra o CubeIDE e crie um novo projeto seguindo o caminho **File -> New Project -> STM32 Project**.
+ - **1º Passo:** Abra o CubeIDE e crie um novo projeto seguindo o caminho **File** -> **New Project** -> **STM32 Project**.
    
 ![Image](https://github.com/user-attachments/assets/889c2ded-44c1-4410-9d53-c8541283c836)
 
@@ -35,11 +35,11 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
 
 - **3º Passo:** Salve o projeto com um nome que você queira na parte de **Project Name** e aperte **Next** e depois clique em **Finish**.
 
-- **4º Passo:** A parte de **Pinout & Configuration**  irá abrir automaticamente, clique na porta PA14 do chip e selecione **SYS_SWCLK**, duas portas do chip irão ficar verde.
+- **4º Passo:** A parte de **Pinout & Configuration**  irá abrir automaticamente, clique na porta **PA14** do chip e selecione **SYS_SWCLK**, duas portas do chip irão ficar verde.
 
 ![Image](https://github.com/user-attachments/assets/098899dd-7d59-432c-a1aa-2b13d3838223)
 
-- **5º Passo:** Agora selecione a porta PA4 e clique em GPIO_Output.
+- **5º Passo:** Agora selecione a porta **PA4** e clique em **GPIO_Output**.
 
 ![Image](https://github.com/user-attachments/assets/d7a6cd4f-b85a-4163-a759-4e4cfa1e4fa6)
 
@@ -49,7 +49,7 @@ Nesse tutorial iremos carregar um código em que iremos piscar um led, toda a in
 
  # Inicializando o Código e Compilando:
 
- - Esse código será bem simples e só iremos adicionar duas linhas comando, na linha 95 do **main.c** estará escrito **while (1)** e embaixo na linha 96 uma chave estará aberta, estre essa chave onde está escrito **/* USER CODE END WHILE*/** escreva o texto abaixo:
+ - Esse código será bem simples e só iremos adicionar duas linhas de comando, na linha 95 do **main.c** estará escrito **while (1)** e embaixo na linha 96 uma chave estará aberta, entre essa chave onde está escrito **/* USER CODE END WHILE*/** escreva o texto abaixo:
 
 ```javascript
 HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_4);	
@@ -59,17 +59,17 @@ HAL_Delay(500);
   
   <img width="437" height="107" alt="Image" src="https://github.com/user-attachments/assets/9625b087-16dc-4e80-92de-19bed24c327b" />
 
-- Pronto nosso código foi feito, agora do lado do martelo que tem na parte de cima da página, terá um icone com uma folha escrito **010** se você passar o mouser por cima, vai aparecer **build all** clique nesse icone e espere até o CubeIDE para de carregar, essa parte o programa irá verificar se o seu código não tem nenhum warning ou erro.
+- Pronto nosso código foi feito, agora do lado do martelo que tem na parte de cima da página, terá um icone com uma folha escrito **010** se você passar o mouser por cima, vai aparecer **build all** clique nesse icone e espere até o CubeIDE pare de carregar, essa parte o programa irá verificar se o seu código não tem nenhum warning ou erro.
 
 ![Image](https://github.com/user-attachments/assets/91198d00-710b-4811-9456-7a43f13ebb69)
 
-- Finalizando essa parte, agora iremos para a montagem do hardware, mas não feche o CubeIDE porque iremos voltar aqui daqui a pouco.
+- Finalizando essa parte, agora iremos para a montagem do hardware, mas não feche o CubeIDE pois iremos voltar nele daqui a pouco.
 
   # Montando o Circuito:
   
 - Nessa etapa nós iremos precisar daqueles materiais que estão escrito no inicio da nossa documentação e realizar a soldagem do chip STM32L010F4P6 no adaptador de SMD e utilizar ele na protoboard.
 
-- Deverá ficar conforme a imagem abaixo, a unica diferença é que o adaptador SMD utilizado nesse tutorial é para o chip de 28 pinos, porém ele também vai fucncionar. 
+- Deverá ficar conforme a imagem abaixo, a única diferença é que o adaptador SMD utilizado nesse tutorial é para o chip de 28 pinos, porém ele também vai fucncionar. 
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/04d34963-d474-4ce2-80fa-726a11064f32" width="300px" />
@@ -85,7 +85,7 @@ HAL_Delay(500);
 
 # Testando o Código e Montagem 
 
-- Vamos agora compilar o código na nosso chip STM32L010F4P6, voltaremos para o software stm32 Cube IDE e seguiremos os passos abaixo:
+- Vamos agora compilar o código na nosso chip STM32L010F4P6, voltaremos para o software STM32 CubeIDE e seguiremos os passos abaixo:
 
  - **1º Passo:** Plugue o cabo USB conectado ao computador já com a montagem (ST-LINK + Chip) conectados.
    
@@ -100,6 +100,11 @@ HAL_Delay(500);
  - O código vai ser carregado no chip automaticamente e se a montagem estiver correta o led deverá piscar de acordo com o GIF abaixo.
 
 ![Image](https://github.com/user-attachments/assets/a0bcb0ed-b183-4ac3-9515-d9dce996bab1)
+
+# Conclusão
+
+Pronto, agora você já é capaz de carregar um código em um chip usando o ST-LINK, verifique os nossos outros tutoriais e caso tenha alguma duvida com relação a nossa documentação ou projeto entre em contato com o autor por via e-mail camposhugo029@gmail.com e bons projetos para você.
+
 
 
 
